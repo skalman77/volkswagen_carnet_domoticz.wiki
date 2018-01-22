@@ -2,7 +2,7 @@
 Below you will find an instruction how to install and use VW CarNet script in Domoticz
 
 ## Prerequisite
-For th script to work you must ensure that you have Python installed, together with required modules, on your domoticz server.
+For the script to work you must ensure that you have Python installed, together with required modules, on your domoticz server.
 
 The following Modules are necessary:
 * re
