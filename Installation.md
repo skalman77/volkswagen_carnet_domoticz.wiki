@@ -17,4 +17,4 @@ The following Modules are necessary:
 1. SSH into your domoticz server
 2. Run the following command from your home folder (probaly the folder you get to after SSH login). 
 
-
+`git pull https://github.com/skalman77/volkswagen_carnet_domoticz.git`
