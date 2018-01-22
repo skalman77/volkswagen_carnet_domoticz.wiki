@@ -68,9 +68,9 @@ The last step is to make your virtual switches to control the VW CarNet services
 `script://VW_CarNet/"scriptname".sh`
 
 The name of the scripts are:
-Charging on = carnet_charge_on.sh
-Charging off = carnet_charge_off.sh
-Climate on = carnet_climatisation_on.sh
-Climate off = carnet_climatisation_off.sh
-Windows heating on = carnet_windowsheat_on.sh
-Windows heating off = carnet_windowheat_off.sh
+* Charging on = carnet_charge_on.sh
+* Charging off = carnet_charge_off.sh
+* Climate on = carnet_climatisation_on.sh
+* Climate off = carnet_climatisation_off.sh
+* Windows heating on = carnet_windowsheat_on.sh
+* Windows heating off = carnet_windowheat_off.sh
